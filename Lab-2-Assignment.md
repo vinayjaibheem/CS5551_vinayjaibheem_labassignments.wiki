@@ -41,4 +41,4 @@ In this page HTML audio and video controls are used
 ![JSLint](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC4.jpg)
 
 ## JSLint2
-![JSLint2](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC6.jpg)
+![JSLint2](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC5.jpg)
