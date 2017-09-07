@@ -8,7 +8,7 @@
 ![Login Page Validation](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC2.jpg)
 
 ## Registration Page
-https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC12.jpg 
+![Registration Page](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC12.jpg)
 
 ## Home Page with Map
 ![Home page with Map](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%202%20Assignment/Documentation/SC7.jpg)
