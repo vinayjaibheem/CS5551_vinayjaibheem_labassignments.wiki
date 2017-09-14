@@ -6,7 +6,7 @@ Below are the screen shots
 <br/>
 ![Login Page](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC2.jpg)
 Have designed the login page using Bootstrap template. Using this page user should enter the appropriate credentials to Login successfully. 
-<br/>
+
 ![Facebook login](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC3.jpg)
 Have used Facebook api to authenticate the user. This will enable the user to log in into the application using Facebook credentials. 
 
