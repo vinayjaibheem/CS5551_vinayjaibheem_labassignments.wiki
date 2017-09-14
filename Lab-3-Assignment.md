@@ -4,10 +4,10 @@
 
 Below are the screen shots
 
-![Login Screen](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC2.JPG)
+![Login screen](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC2.JPG)
 Have designed the login page using Bootstrap template. Using this page user should enter the appropriate credentials to Login successfully. 
 
- ![Logging in through Facebook](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC3.jpg)
+![Facebook login](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC3.JPG)
 Have used Facebook api to authenticate the user. This will enable the user to log in into the application using Facebook credentials. 
 
 ## 2.	Client Side Mash Up
@@ -23,7 +23,7 @@ Along with top 5 trending videos for keyword, the translated value is also displ
 ![Code screenshot](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC6.jpg)
 This is the code which I have used to develop the Client Mashup web application.
 
-## UI design using Wireframe tool
+## 3. UI design using Wireframe tool
 
 ![Wireframe](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%203%20Assignment/Documentation/SC1.jpg)
 Designed the blueprint for my Client Mashup web application using creately wireframe tool.
