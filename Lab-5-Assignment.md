@@ -13,10 +13,12 @@ User can upload the image using the upload button
 
 ![Gallery](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%205%20Assignment/Documentation/2.png)
 
-**After selecting upload button user can select the image from gallery where the pictures are available to make use for Clarifai API**
+After selecting upload button user can select the image from gallery where the pictures are available to make use for Clarifai API
 
 **c.	Identified object to find it nearest shopping location.**
 
 ![Result](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%205%20Assignment/Documentation/3.png)
 
 Finally the nearest shopping location is displayed below the image in the application.
+
+[Source](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments)
