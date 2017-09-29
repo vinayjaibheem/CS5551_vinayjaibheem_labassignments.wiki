@@ -1,0 +1,1 @@
+## 1)	Create a creative Android application for detecting captured images
