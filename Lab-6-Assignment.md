@@ -40,3 +40,6 @@ As FootBall is a sport, we can see that value 1 is given for category sport and 
 
 ## 2. Unit Test cases for my application
 
+![test cases](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%206%20Assignment/Documentation/testcases.JPG)
+
+Designed test cases for my application.
