@@ -1,7 +1,9 @@
 ##	Extended my application created in Lab tutorial 6 with the following: 
 
 **o	Used at least one cordova plugin related to my project (Date Picker)**
+
 **o	Used Yslow to analyse the performance of all my htmls**
+
 **o	Deploy my application to any of my android device**
 
 Created an application using date picker plugin which is visualized in mobile as below.
