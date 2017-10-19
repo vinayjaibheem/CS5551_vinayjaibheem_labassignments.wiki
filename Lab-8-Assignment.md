@@ -21,9 +21,9 @@ The Server side contains three REST services
 
 * The Client Side Contains HTML file for the design and implementation
 
-The Application is made up of 2 pages
+**The Application is made up of 2 pages**
 
-**The two Pages are:**
+The two Pages are:
 
 * The Image Input Knowledge generation and Classification Page.
 * The second is Graph Generation Page.
