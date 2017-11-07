@@ -12,6 +12,6 @@ Below is the home page of my android wear application
 
 User should click the get tide button in order to get the tide details.
 
-![Main](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/Capture2.JPG)
+![Main](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/2.JPG)
 
 After clicking the get tide button, app displays the tide information for the respective location.
