@@ -15,3 +15,30 @@ User should click the get tide button in order to get the tide details.
 ![Main](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/2.JPG)
 
 After clicking the get tide button, app displays the tide information for the respective location.
+
+**Heroku Deployment**
+
+We follow some steps for deploying the NodeJS Application to Heroku. The steps are:
+
+* git init
+* git add .
+* heroku login
+* heroku commit -m "Initting"
+* heroku create
+* git push master
+
+Deployed my application on Heroku using specified commands.
+
+![Deployed](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/4.JPG)
+
+![Deployed](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/5.JPG)
+
+Above screen shots shows that the deployment is successful.
+
+![Heroku](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/6.JPG)
+
+These are my projects which are present in my Heroku account.
+
+Finally, my application is run using Heroku server.
+
+![Final](https://github.com/vinayjaibheem/CS5551_vinayjaibheem_labassignments/blob/master/Lab%2010%20Assignment/Documentation/heroku.JPG)
